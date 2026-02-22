@@ -1,0 +1,26 @@
+plugins {
+    id 'java-library'
+}
+
+group = 'org.franzflow.tinystream'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven { url "https://jitpack.io" }
+}
+
+dependencies {
+    implementation group: 'org.apache.commons', name: 'commons-math3', version: '3.6.1'
+
+    compileOnly 'org.projectlombok:lombok:1.18.30'
+    annotationProcessor 'org.projectlombok:lombok:1.18.30'
+
+    testCompileOnly 'org.projectlombok:lombok:1.18.30'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.30'
+}
+
+dependencyLocking {
+    lockAllConfigurations()
+}
+
